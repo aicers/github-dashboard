@@ -30,11 +30,7 @@ export type TrendPoint = {
 };
 
 export type PeriodKey =
-  | "previous4"
-  | "previous3"
-  | "previous2"
-  | "previous"
-  | "current";
+  "previous4" | "previous3" | "previous2" | "previous" | "current";
 
 export type MetricHistoryEntry = {
   period: PeriodKey;

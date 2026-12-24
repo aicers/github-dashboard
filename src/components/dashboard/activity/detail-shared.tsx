@@ -35,10 +35,7 @@ import {
 import { cn } from "@/lib/utils";
 
 export type ProjectFieldKey =
-  | "priority"
-  | "weight"
-  | "initiationOptions"
-  | "startDate";
+  "priority" | "weight" | "initiationOptions" | "startDate";
 
 export const PROJECT_FIELD_LABELS: Record<ProjectFieldKey, string> = {
   priority: "Priority",

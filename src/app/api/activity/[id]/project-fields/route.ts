@@ -11,10 +11,7 @@ import type { IssueProjectStatus } from "@/lib/activity/types";
 import { adminRoute } from "@/lib/api/route-handler";
 
 type ProjectFieldKey =
-  | "priority"
-  | "weight"
-  | "initiationOptions"
-  | "startDate";
+  "priority" | "weight" | "initiationOptions" | "startDate";
 
 const FIELD_LABEL_MAP: Record<ProjectFieldKey, string> = {
   priority: "Priority",
