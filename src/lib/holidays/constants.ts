@@ -1,12 +1,5 @@
 export type HolidayCalendarCode =
-  | "kr"
-  | "us-ca"
-  | "us-ny"
-  | "jp"
-  | "cn"
-  | "uk"
-  | "fr"
-  | "uz";
+  "kr" | "us-ca" | "us-ny" | "jp" | "cn" | "uk" | "fr" | "uz";
 
 export type HolidayCalendarDefinition = {
   code: HolidayCalendarCode;

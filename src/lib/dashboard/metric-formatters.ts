@@ -28,11 +28,7 @@ export function formatDuration(
 export type MetricImpact = "positive" | "negative" | "neutral";
 
 export type MetricFormat =
-  | "count"
-  | "hours"
-  | "ratio"
-  | "percentage"
-  | "multiplier";
+  "count" | "hours" | "ratio" | "percentage" | "multiplier";
 
 export function formatMetricValue(
   metric: { current: number } & { unit?: "hours" | "days" },

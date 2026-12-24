@@ -15,9 +15,7 @@ type MockFetchResponseConfig = {
 };
 
 type MockFetchDescriptor =
-  | FetchMockHandler
-  | Response
-  | MockFetchResponseConfig;
+  FetchMockHandler | Response | MockFetchResponseConfig;
 
 const originalFetch = global.fetch;
 const handlerQueue: FetchMockHandler[] = [];

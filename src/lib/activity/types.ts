@@ -3,27 +3,16 @@ import type { DateTimeDisplayFormat } from "@/lib/date-time-format";
 export type ActivityItemType = "issue" | "pull_request" | "discussion";
 
 export type IssueProjectStatus =
-  | "no_status"
-  | "todo"
-  | "in_progress"
-  | "done"
-  | "pending"
-  | "canceled";
+  "no_status" | "todo" | "in_progress" | "done" | "pending" | "canceled";
 
 export type ActivityStatusFilter =
-  | "open"
-  | "closed"
-  | "merged"
-  | IssueProjectStatus;
+  "open" | "closed" | "merged" | IssueProjectStatus;
 
 export type ActivityPullRequestStatusFilter =
-  | "pr_open"
-  | "pr_merged"
-  | "pr_closed";
+  "pr_open" | "pr_merged" | "pr_closed";
 
 export type ActivityDiscussionStatusFilter =
-  | "discussion_open"
-  | "discussion_closed";
+  "discussion_open" | "discussion_closed";
 
 export type ActivityIssueBaseStatusFilter = "issue_open" | "issue_closed";
 

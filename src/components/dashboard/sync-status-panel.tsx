@@ -93,11 +93,7 @@ type ApiStatusResponse = {
 };
 
 type MentionStatusValue =
-  | "running"
-  | "success"
-  | "failed"
-  | "partial"
-  | "skipped";
+  "running" | "success" | "failed" | "partial" | "skipped";
 
 type MentionBatchState = {
   status: "queued" | "success" | "failed";

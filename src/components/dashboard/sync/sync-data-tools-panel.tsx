@@ -55,11 +55,7 @@ type MentionClassificationSummary = {
 };
 
 type UnansweredMentionStatusValue =
-  | "running"
-  | "success"
-  | "failed"
-  | "partial"
-  | "skipped";
+  "running" | "success" | "failed" | "partial" | "skipped";
 
 type MentionClassificationMode = "standard" | "force";
 
